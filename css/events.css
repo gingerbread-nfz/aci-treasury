@@ -1,0 +1,18 @@
+.events { padding:12px 16px 4px; }
+.events h3 { margin:20px 0 8px; }
+.events h2 { overflow-wrap:anywhere; }
+.event-card { display:block; width:100%; text-align:left; background:#fff; color:inherit;
+  border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:10px; }
+.event-name { display:flex; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.event-name b { min-width:0; overflow-wrap:anywhere; }
+.event-name small { white-space:nowrap; }
+.event-name small, .note { color:var(--grey); font-size:13px; }
+.totals { display:flex; flex-wrap:wrap; gap:8px 16px; }
+.totals span { display:flex; flex-direction:column; flex:1 0 auto; }
+.totals small { color:var(--grey); font-size:12px; }
+.totals b { white-space:nowrap; }
+.totals .in { color:var(--green); }
+.totals .out { color:var(--red); }
+.back { padding-left:0; }
+.event-actions { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 4px; }
+.locked-note { color:var(--grey); text-align:center; margin:0; }

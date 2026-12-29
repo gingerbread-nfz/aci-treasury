@@ -1,0 +1,19 @@
+.wide { display:block; width:100%; margin:8px 0; }
+.preview { font-size:13px; border:1px solid var(--line); border-radius:8px; padding:8px; overflow-wrap:anywhere; }
+.review-row { display:flex; align-items:center; justify-content:space-between; gap:8px; border-bottom:1px solid var(--line); }
+.review-row label.check { flex:1; min-width:0; margin:8px 0; overflow-wrap:anywhere; }
+.review-row small { display:block; color:var(--grey); }
+.review-row .warning-text { color:#8a5a00; font-weight:600; }
+.actions.sticky { position:sticky; bottom:0; background:#fff; padding:8px 0; }
+#print { display:none; }
+@media print {
+  body { background:#fff; }
+  body > * { display:none !important; }
+  body:not(.locked) > #print { display:block !important; }
+  #print { font-size:11px; }
+  #print table { width:calc(100% - 2px); margin:0 1px; border-collapse:collapse; }
+  #print th, #print td { border:1px solid #999; padding:3px 5px; text-align:left; overflow-wrap:anywhere; }
+  #print .num { text-align:right; white-space:nowrap; }
+  #print tr { break-inside:avoid; }
+  #print .sum { font-weight:700; font-size:13px; }
+}
